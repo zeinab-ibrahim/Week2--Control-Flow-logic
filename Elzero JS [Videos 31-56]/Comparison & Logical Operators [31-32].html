@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison & Logical Operators</title>
+</head>
+<body>
+<script>
+//1
+console.log(100 == "100");
+console.log(100 != 1000);
+console.log(110 > 100 || 10 < 20);
+console.log(-10 == "-10");
+console.log(! -50 == !+"-40"); 
+console.log(- -50 != +"-40");
+console.log(+ 10 <= -"-40");
+console.log(+ "10" === 10);
+console.log(!20 ===false);
+
+//2
+let num1 = 10;
+let num2 = 20;
+console.log(num1 !=num2); // true
+console.log(typeof num1===typeof num2); // true
+console.log(num1 <= num2); // true
+console.log(num2 >= num1); // true
+console.log(num1 < num2); // true
+console.log(num2 > num1); // true
+
+//3
+let xx = 20;
+let yy = 30;
+let zz= 10;
+
+console.log(xx < yy && xx > zz ||xx > yy); // true
+console.log(xx < yy || xx < zz); // true
+console.log(!(xx > yy) && !(xx > yy) && !(xx < zz) && !(xx == zz)); // true 
+</script>
+</body>
+</html>

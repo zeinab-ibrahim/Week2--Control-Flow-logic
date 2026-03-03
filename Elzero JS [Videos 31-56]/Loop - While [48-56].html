@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop - While </title>
+</head>
+<body>
+<script>
+
+/*1
+let start = 10;
+let end = 100;
+let exclude = 40;
+for(start;start<=end;start+=10){
+  if(start===exclude)continue;
+  console.log(start)  
+}*/
+
+
+/*2
+let start = 10;
+let end = 0;
+let stop = 3;
+for(let i=start;i>=stop;i-=1){
+    if (i < start) {
+    console.log(Number("0" + i ));
+  } else {
+    console.log(i);
+  }
+}*/
+
+
+/*3
+let start = 1;
+let end = 6;
+let breaker = 2;
+for(let i=start;i<=end;i++){
+  console.log(i)
+  for(let j=breaker;j<end;j+=breaker){
+    console.log(`-- ${j}`)
+  }
+}*/
+
+/*4
+let index = 10;
+let jump = 2;
+for (;;) {
+  console.log(index)
+  index-=jump
+  if(index===jump) break;
+}*/
+
+
+/*5
+let friends = ["Ahmed", "Sayed", "Eman", "Mahmoud", "Ameer", "Osama", "Sameh"];
+let letter = "a";
+
+let counter = letter.length; // هنبدأ من 1 بشكل ديناميكي
+
+for (let i = friends.indexOf(friends[0]); i < friends.length; i++) {
+  if (friends[i][letter.indexOf(letter)].toLowerCase() === letter.toLowerCase()) {
+    continue;
+  }
+  console.log(`"${counter} => ${friends[i]}"`);
+  counter += letter.length;
+}*/
+
+
+/*6
+let start = 0;
+let swappedName = "elZerO";
+let result=""
+for(let i =start;i<swappedName.length;i++){
+    if(swappedName[i]===swappedName[i].toUpperCase()){
+    result+=  swappedName[i].toLowerCase()
+    }else {
+    result+= swappedName[i].toUpperCase()
+    }
+}
+console.log(`${result}`)*/
+
+
+/*7
+let start = 0;
+let mix = [1, 2, 3, "A", "B", "C", 4];
+for (let i = start; i< mix.length; i++) {
+  if(typeof mix[i] !== "number") continue;
+  if(mix[i]===(start.toString().length)) continue;
+  console.log(mix[i])
+}*/
+</script>
+</body>
+</html>

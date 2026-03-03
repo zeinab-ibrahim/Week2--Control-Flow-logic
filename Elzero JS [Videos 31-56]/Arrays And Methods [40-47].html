@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays And Methods</title>
+</head>
+<body>
+<script>
+
+//1
+let myFriends = ["Ahmed", "Elham", "Osama", "Gamal"];
+let num = 3;
+
+// Method 1
+console.log(myFriends.slice(myFriends.indexOf("Ahmed"),num)); // ["Ahmed", "Elham", "Osama"];
+console.log(myFriends.slice(false, num));
+// Method 2
+console.log(myFriends.pop())
+console.log(myFriends)
+
+//2
+let friends = ["Ahmed", "Eman", "Osama", "Gamal"];
+friends.shift()
+friends.pop()
+console.log(friends); // ["Eman", "Osama"]
+
+//3
+let arrOne = ["C", "D", "X"];
+let arrTwo = ["A", "B", "Z"];
+let finalArr = [...arrTwo.reverse().slice(false, true), ...arrOne.reverse(), ...arrTwo];
+console.log(finalArr); // ["Z", "X", "D", "C", "B", "A"]
+
+//4
+let website = "Go";
+let words = [`${website}ogle`, "Facebook", ["Elzero", "Web", "School"]];
+console.log(words[words.length-1][0].slice(website.length).toUpperCase());
+
+//5
+let needle = "JS";
+let haystack = ["PHP", "JS", "Python"];
+
+// Write 3 Solutions
+if (haystack.includes(needle)) {
+  console.log("Found");
+}
+
+for( let i=0;i<haystack.length;i++){
+  if (haystack[i] === needle) {
+    console.log("Found");
+    break;
+  }
+}
+
+if (haystack.indexOf(needle) !== -1) {
+  console.log("Found");
+}
+
+//6
+let arr1 = ["A", "C", "X"];
+let arr2 = ["D", "E", "F", "Y"];
+let allArrs = [];
+allArrs=(arr2[arr1.length-1] + arr1[arr1.length-1] +arr2[arr1.length]).toLowerCase()
+console.log(allArrs); // fxy 
+
+</script>
+</body>
+</html>
